@@ -154,6 +154,7 @@ assert s.count(anchor) == 1; s = s.replace(anchor, anchor + PHILIPP, 1)
 s = re.sub(r"<title>.*?</title>\s*<meta name=\"description\"[^>]*>", lambda m: HEAD, s, count=1, flags=re.S)
 i = s.index("<footer>"); s = s[:i] + faq_html() + "\n" + s[i:]
 s = s.replace('<a href="https://www.theceocohort.com/privacy"', '<a href="#faq">FAQ</a>\n<a href="https://www.theceocohort.com/privacy"', 1)
+s = s.replace("https://calendly.com/ceocohort/consult", "https://calendly.com/ceocohort/ceo")  # 12/1: jonscap books ceocohort/ceo
 open("jonscap.html", "w").write(s)
 
 llms = [f"# Jonathan Herzog", "", f"> {FAQ[0][1]}", "",
