@@ -153,6 +153,7 @@ PHILIPP = '''
 PRESTON = '''
     <div class="tcard">
       <div class="thead"><img src="images/preston.jpg" alt="Preston Ellis"><div class="tname">Preston Ellis<span>Axiom &middot; Y Combinator</span></div></div>
+      <img src="images/preston_yc.jpg" alt="Fastest YC companies from Demo Day to $100M revenue: #1 Axiom, 2.4 months (W25, hit $100M May 2025)" style="display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:4px;margin:0 0 16px">
       <blockquote>&ldquo;I made $100 Million in 2.4 Months.&rdquo;</blockquote>
     </div>'''
 anchor = '<div class="label" style="text-align:center;">Trusted by 1000+ Founders</div>\n  <div class="tcards">'
