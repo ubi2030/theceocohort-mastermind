@@ -148,6 +148,7 @@ PHILIPP = '''
       <div class="thead"><img src="images/philipp.jpg" alt="Philipp Zentner"><div class="tname">Philipp Zentner<span>CEO, LI.FI</span></div></div>
       <div class="tstat">$52M+ <span>raised</span></div>
       <blockquote>&ldquo;I f*cking love it [coaching with Jonathan].&rdquo;</blockquote>
+      <a class="tlisten" href="https://open.spotify.com/episode/6p09Etpk4Bb8PU4nlAzja5" target="_blank" rel="noopener">Listen to the interview &rarr;</a>
     </div>'''
 # 12/16: Preston Ellis (Axiom, Y Combinator) card on jonscap.com ONLY, after Philipp
 PRESTON = '''
