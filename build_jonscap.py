@@ -149,8 +149,14 @@ PHILIPP = '''
       <div class="tstat">$52M+ <span>raised</span></div>
       <blockquote>&ldquo;I f*cking love it [coaching with Jonathan].&rdquo;</blockquote>
     </div>'''
+# 12/16: Preston Ellis (Axiom, Y Combinator) card on jonscap.com ONLY, after Philipp
+PRESTON = '''
+    <div class="tcard">
+      <div class="thead"><img src="images/preston.jpg" alt="Preston Ellis"><div class="tname">Preston Ellis<span>Axiom &middot; Y Combinator</span></div></div>
+      <blockquote>&ldquo;I made $100 Million in 2.4 Months.&rdquo;</blockquote>
+    </div>'''
 anchor = '<div class="label" style="text-align:center;">Trusted by 1000+ Founders</div>\n  <div class="tcards">'
-assert s.count(anchor) == 1; s = s.replace(anchor, anchor + PHILIPP, 1)
+assert s.count(anchor) == 1; s = s.replace(anchor, anchor + PHILIPP + PRESTON, 1)
 s = re.sub(r"<title>.*?</title>\s*<meta name=\"description\"[^>]*>", lambda m: HEAD, s, count=1, flags=re.S)
 i = s.index("<footer>"); s = s[:i] + faq_html() + "\n" + s[i:]
 s = s.replace('<a href="https://www.theceocohort.com/privacy"', '<a href="#faq">FAQ</a>\n<a href="https://www.theceocohort.com/privacy"', 1)
