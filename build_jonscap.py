@@ -158,7 +158,16 @@ PRESTON = '''
       <blockquote>&ldquo;I made $100 Million in 2.4 Months.&rdquo;</blockquote>
     </div>'''
 anchor = '<div class="label" style="text-align:center;">Trusted by 1000+ Founders</div>\n  <div class="tcards">'
-assert s.count(anchor) == 1; s = s.replace(anchor, anchor + PHILIPP + PRESTON, 1)
+# 12/17: Dr. Tony Blau (All4Cure) card on jonscap.com ONLY, after Preston
+TONY = '''
+    <div class="tcard">
+      <div class="thead"><img src="images/tony.jpg" alt="Dr. Tony Blau"><div class="tname">Dr. Tony Blau<span>CEO, All4Cure</span></div></div>
+      <div class="tstat">$1M <span>closed in 30 days</span> &middot; 2 <span>Fortune 100 closed</span></div>
+      <div class="tdetail">$3.5M in enterprise deals closed</div>
+      <blockquote>&ldquo;I closed $1 million in 30 days.&rdquo;</blockquote>
+      <a class="tlisten" href="https://podcasts.apple.com/ca/podcast/client-interview-dr-tony-blau-founder-ceo-all4cure/id1612031713?i=1000806766024" target="_blank" rel="noopener">Listen to the interview &rarr;</a>
+    </div>'''
+assert s.count(anchor) == 1; s = s.replace(anchor, anchor + PHILIPP + PRESTON + TONY, 1)
 s = re.sub(r"<title>.*?</title>\s*<meta name=\"description\"[^>]*>", lambda m: HEAD, s, count=1, flags=re.S)
 i = s.index("<footer>"); s = s[:i] + faq_html() + "\n" + s[i:]
 s = s.replace('<a href="https://www.theceocohort.com/privacy"', '<a href="#faq">FAQ</a>\n<a href="https://www.theceocohort.com/privacy"', 1)
