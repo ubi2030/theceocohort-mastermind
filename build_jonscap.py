@@ -162,7 +162,7 @@ anchor = '<div class="label" style="text-align:center;">Trusted by 1000+ Founder
 TONY = '''
     <div class="tcard">
       <div class="thead"><img src="images/tony.jpg" alt="Dr. Tony Blau"><div class="tname">Dr. Tony Blau<span>CEO, All4Cure</span></div></div>
-      <div class="tstat">$1M <span>closed in 30 days</span> &middot; 2 <span>Fortune 100 closed</span></div>
+      <div class="tstat">$1M <span>closed in 30 days</span> &middot; 2 <span>Fortune 100s</span></div>
       <div class="tdetail">$3.5M in enterprise deals closed</div>
       <blockquote>&ldquo;I closed $1 million in 30 days.&rdquo;</blockquote>
       <a class="tlisten" href="https://podcasts.apple.com/ca/podcast/client-interview-dr-tony-blau-founder-ceo-all4cure/id1612031713?i=1000806766024" target="_blank" rel="noopener">Listen to the interview &rarr;</a>
